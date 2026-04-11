@@ -11,6 +11,11 @@
       "sourceType": "github",
       "computedHash": "89cd4cc355d2ff882866faacfaf798acf8475d46d09c3f91a98353c5c823b3ba"
     },
+    "brainstorming": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "8df9b47092524833138b58682d03f2e153a242e550d1693657afdbee0cc9cdb0"
+    },
     "clean-architecture": {
       "source": "wondelai/skills",
       "sourceType": "github",
@@ -56,6 +61,11 @@
       "sourceType": "github",
       "computedHash": "7addbfde0ac5d96f178b92ef85f81ba6b69a655454dd90781aedd76163a3ed40"
     },
+    "dispatching-parallel-agents": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "e21044ae7496fc285f1df9ff3fb518a3a20bea6f5216c1f59f4987e12c769a0a"
+    },
     "domain-driven-design": {
       "source": "wondelai/skills",
       "sourceType": "github",
@@ -65,6 +75,16 @@
       "source": "wondelai/skills",
       "sourceType": "github",
       "computedHash": "c7cf8160dd8deb380d8c8aeca039825eaec52a12ff5262f3e46e9a20c79fd890"
+    },
+    "executing-plans": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "2f709d1a2c7564f8ce6a9bb707e7f5451117ba80f8e8e2302662c29bc61246a6"
+    },
+    "finishing-a-development-branch": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "9edba9a38684c060fdc38290f640e1dc0c37de286723ac9be73bacacf7cd6f3d"
     },
     "frontend-design": {
       "source": "anthropics/skills",
@@ -166,6 +186,11 @@
       "sourceType": "github",
       "computedHash": "c04ca2b873611428826c3fb58d282f35f3e5e46da773fb7a0b6b8f17caef1ce6"
     },
+    "receiving-code-review": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "2760c85d4f4117b0006e7ba755f4bbd61f8f4c185f347999763c97f507274e30"
+    },
     "refactoring-patterns": {
       "source": "wondelai/skills",
       "sourceType": "github",
@@ -180,6 +205,11 @@
       "source": "wondelai/skills",
       "sourceType": "github",
       "computedHash": "6b85141ae517711547a653bc84b8996d6b7d06121413a5591a23497cb87efcfd"
+    },
+    "requesting-code-review": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "246e65cd72a7e360987d94e6c61564ce6d71c6361d1784d529d70e4cbbe8522d"
     },
     "scorecard-marketing": {
       "source": "wondelai/skills",
@@ -201,10 +231,25 @@
       "sourceType": "github",
       "computedHash": "eca7e0ca18da7a5833b7ff8553ebf4eac1030992a1de54165a4392333217db59"
     },
+    "subagent-driven-development": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "a197f8e5fba5ea59013e1adbaa90dd42db35de8f074feca200c8038de584a83b"
+    },
     "system-design": {
       "source": "wondelai/skills",
       "sourceType": "github",
       "computedHash": "6e549f8d00b820e8ff80aec4826a731fea111227d1d4cf689dd484ced4687cba"
+    },
+    "systematic-debugging": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "72e9ab72627e4fd8ed26a582e82309a98ecdc4f6e1c99418430ac05682c9e91d"
+    },
+    "test-driven-development": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "126f1ebf6ccd414f42544f6e83d8cc5adb089e1108eaffb7c400701e37eecd9f"
     },
     "top-design": {
       "source": "wondelai/skills",
@@ -221,10 +266,25 @@
       "sourceType": "github",
       "computedHash": "0a413bf988d06481f69bb81df2070741c3ba12dd9f1be2706d57f259c905992d"
     },
+    "using-git-worktrees": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "52bbb4b6e80918e83e92a1514f3b3757712154c2a8a42de24919e48a794c54fc"
+    },
+    "using-superpowers": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "e0eced9fbb205c212f420aded0c6f2bf5d5f059254679a8459b4fe72390160be"
+    },
     "ux-heuristics": {
       "source": "wondelai/skills",
       "sourceType": "github",
       "computedHash": "470afca937ee2410fdd3423d6784b60d08a33f30022840a86b00f87a3ca9ad5f"
+    },
+    "verification-before-completion": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "9b446f0c7fe1cfb560b1d34439523b1a76d5f177290007b2c053a1c749a4a8ba"
     },
     "web-design-guidelines": {
       "source": "vercel-labs/agent-skills",
@@ -235,6 +295,16 @@
       "source": "wondelai/skills",
       "sourceType": "github",
       "computedHash": "f611f6e756bc592d2b9f5fb118c6335758a056454fd0f5c477633d94da036264"
+    },
+    "writing-plans": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "bfaed11054ad8021c66860244e2d2e0d1eca483ae9f5fbfcb956e99c61f5c3d7"
+    },
+    "writing-skills": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "c0a92e629e39ea91b1f54da67a6aa92723008a8ef5b500c6de078f55485937c7"
     }
   }
 }
