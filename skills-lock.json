@@ -81,6 +81,11 @@
       "sourceType": "github",
       "computedHash": "2fdb64251423543d98363304ca7f189459407b97496b1a44c12c4e24b7f98a59"
     },
+    "humanizer": {
+      "source": "blader/humanizer",
+      "sourceType": "github",
+      "computedHash": "b813857f183da05d08d5a80adac671df94c139f855809bd47ab8b7bb245546a2"
+    },
     "hundred-million-offers": {
       "source": "wondelai/skills",
       "sourceType": "github",
